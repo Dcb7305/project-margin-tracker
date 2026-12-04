@@ -38,7 +38,7 @@ Conditional formatting highlights burn over 90% (yellow) and 100% (red), and sho
 ## Validation
 
 - Time tab total (517 hours) matches the pivot table grand total, so `SUMIFS` and the pivot agree.
-- Invoice total (\$81,675) matches the Summary tab's "Invoiced \$" total.
+- Invoice total ($81,675) matches the Invoiced total on the Summary tab.
 - The 10-hour gap between hours logged (517) and hours billed (507) traces to a single invoice.
 
 ## Key findings
